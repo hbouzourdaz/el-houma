@@ -1805,14 +1805,6 @@
   "changes": "speech model; the spoken lines in vo/ were generated with it for this game, no real person was recorded or imitated"
  },
  {
-  "title": "Kokoro-82M",
-  "author": "hexgrad",
-  "source": "https://huggingface.co/hexgrad/Kokoro-82M",
-  "license": "Apache 2.0",
-  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
-  "changes": "speech model; its synthetic voices gave the lines in vo/ their timbre"
- },
- {
   "files": [
    "js/gfx.js"
   ],
@@ -2593,5 +2585,61 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "source": "https://sketchfab.com/3d-models/14032983f5eb47cfac536c054e9e7c8d",
   "changes": "خُفّف عدد المثلثات وخُبزت الخامات في صورة واحدة صغيرة"
+ },
+ {
+  "title": "House Door Open Close Interior",
+  "author": "squareal",
+  "source": "https://freesound.org/s/237403/",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/wo.mp3"
+ },
+ {
+  "title": "House Door Closing Interior",
+  "author": "squareal",
+  "source": "https://freesound.org/s/237405/",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/wc.mp3"
+ },
+ {
+  "title": "Door, Wooden, Close, A (H4n).wav",
+  "author": "InspectorJ",
+  "source": "https://freesound.org/s/411790/",
+  "license": "CC BY 3.0",
+  "license_url": "http://creativecommons.org/licenses/by/3.0/",
+  "changes": "cut, levelled, mono MP3; snd/wd.mp3"
+ },
+ {
+  "title": "Footsteps_6_Dirt_shoe.wav",
+  "author": "monte32",
+  "source": "https://freesound.org/s/353799/",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/fg0 to fg2"
+ },
+ {
+  "title": "walking_footsteps_tennis_shoes_tile_floor_4.wav",
+  "author": "daboy291",
+  "source": "https://freesound.org/s/138058/",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/ft0 to ft2"
+ },
+ {
+  "title": "WoodType_1_Footstep_Sneakers.wav",
+  "author": "monte32",
+  "source": "https://freesound.org/s/405114/",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/fw0 to fw2"
+ },
+ {
+  "title": "Gemini text-to-speech",
+  "author": "Google",
+  "source": "https://ai.google.dev/gemini-api/docs/speech-generation",
+  "license": "Gemini API terms",
+  "license_url": "https://ai.google.dev/gemini-api/terms",
+  "changes": "synthetic voices; all spoken lines in vo/"
  }
 ]

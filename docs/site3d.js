@@ -149,7 +149,7 @@ totalEmissiveRadiance+=diffuseColor.rgb*vec3(.10,.025,.012)*sS*(1.-uNight*.9);`)
 vK=vec4(${l?"vec3(1.),1.":"kc.rgb*kc.rgb,mk"});${d}`).replace("#include <project_vertex>",`#include <project_vertex>
 `+oo),p.fragmentShader=`varying vec4 vK;varying vec3 vW;uniform float uNight;${re}
 `+p.fragmentShader.replace("#include <map_fragment>",`#include <map_fragment>
-diffuseColor.rgb*=vK.rgb;if(vK.a<.5)diffuseColor.a=1.;${t||Ee.on?"":"{float n=length(vW-cameraPosition);if(n<5.5&&fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))>smoothstep(2.6,5.5,n))discard;}"}`).replace("#include <normal_fragment_begin>",`#include <normal_fragment_begin>
+diffuseColor.rgb*=vK.rgb;${t?"":`if(vK.a>.5)diffuseColor.rgb=mix(vec3(dot(diffuseColor.rgb,vec3(.3,.59,.11))),diffuseColor.rgb,.8)*${l?".66":".94"};`}if(vK.a<.5)diffuseColor.a=1.;${t||Ee.on?"":"{float n=length(vW-cameraPosition);if(n<5.5&&fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))>smoothstep(2.6,5.5,n))discard;}"}`).replace("#include <normal_fragment_begin>",`#include <normal_fragment_begin>
 if(vK.a>.5)normal=normalize(vNormal);`).replace("#include <alphatest_fragment>",`#include <alphatest_fragment>
 `+(t||!Ee.on?"":"diffuseColor.a*=smoothstep(1.8,6.,length(vW-cameraPosition));if(diffuseColor.a<.02)discard;")).replace("#include <emissivemap_fragment>",na).replace("#include <opaque_fragment>",`#if NUM_DIR_LIGHTS>0
 if(vK.a>.5){float b=max(0.,-dot(normal,directionalLights[0].direction))*.55+pow(max(0.,dot(-normalize(vViewPosition),directionalLights[0].direction)*-1.),3.)*.0;outgoingLight+=diffuseColor.rgb*directionalLights[0].color*b*vec3(.16,.2,.05);}

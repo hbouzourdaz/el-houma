@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>الحومة</title>
+<meta name="claude:search" content="لعبة قيادة عالم مفتوح ثلاثية الأبعاد في مدينة سطيف الجزائرية: سيارات بمقصورة كاملة، فعاليات، وقصة عرس من ستة فصول. Open-world 3D driving game set in the Algerian city of Sétif, built from OpenStreetMap data.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body class="loading">
+<canvas id="game"></canvas>
+<div id="hud">
+  <div id="goal"></div>
+  <div id="clock"></div>
+  <div id="nav"><canvas id="mini" width="360" height="360"></canvas><div id="street"><b></b><i></i></div></div>
+  <div id="fps" dir="ltr"></div>
+  <div id="dash"><b id="gear"></b><b id="kmh">0</b><i class="en">km/h</i><u></u><span id="tell"></span><span id="what"></span></div>
+  <div id="prompt"></div>
+  <i id="dot" hidden></i>
+  <div id="keys"></div>
+  <div id="big"></div>
+  <div id="toast"></div>
+  <div id="talk"><i id="face"></i><b></b><p></p><small>↵</small></div>
+  <div id="stand" hidden></div>
+  <div id="quiz" hidden></div>
+  <div id="say" hidden></div>
+</div>
+<div id="fade"></div>
+<div id="touch"><div id="stick"><i></i></div><div class="tb"><button data-k="KeyR" data-i="radio" aria-label="الراديو"></button><button data-k="KeyI" data-i="power" aria-label="محرك"></button><button data-k="KeyG" data-i="car" aria-label="مركبات"></button><button data-k="KeyV" data-i="eye" aria-label="الكاميرا"></button><button data-k="KeyM" data-i="map" aria-label="خريطة"></button><button data-k="Escape" data-i="pause" aria-label="توقف"></button></div><button data-k="KeyZ" data-i="left" aria-label="يسار"></button><button data-k="KeyC" data-i="right" aria-label="يمين"></button><button data-k="KeyF" data-i="hand" aria-label="استعمال"></button><button data-k="Space" data-i="brake" aria-label="فرملة"></button><button data-k="ShiftLeft" data-i="run" aria-label="ركض"></button><button data-k="KeyH" data-i="horn" aria-label="المنبّه"></button><button data-k="KeyL" data-i="low" aria-label="الأضواء"></button><button data-k="KeyB" data-i="belt" aria-label="الحزام"></button><button data-k="KeyJ" data-i="window" aria-label="النافذة"></button></div>
+<section id="map" hidden></section>
+<section id="menu" hidden>
+  <div class="top"><div class="logo"><b>الحومة</b><i class="plate">19</i></div><div id="me"></div><div id="nx"></div></div>
+  <div class="by2"></div>
+  <div id="pane"></div>
+  <nav id="nv"></nav>
+</section>
+<div id="load"><div class="sl"><i style="--n:0;background-image:url(ui/l0.webp)"></i><i style="--n:1;background-image:url(ui/l1.webp)"></i><i style="--n:2;background-image:url(ui/l2.webp)"></i><i style="--n:3;background-image:url(ui/l3.webp)"></i><i style="--n:4;background-image:url(ui/l4.webp)"></i></div>
+  <div class="lh"><div class="logo"><b>El Houma</b><i class="ar">الحومة · سطيف</i></div><span class="by">تطوير <b>Hakim Bouzourdaz</b> <i class="ar">حكيم بوزورداز</i></span></div>
+  <div class="lw"><div class="tip"><b>نصيحة</b><p id="ti"></p></div><div class="lr"><p id="lt">جارٍ التحميل</p><span class="pc"><b id="lp">0</b>%</span></div><div class="bar"><i id="lb"></i></div></div><p id="pk"></p></div>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<base href="play/">
+<title>El Houma</title>
+<meta name="description" content="A free driving and city-life game set in Sétif, Algeria. Play it in the browser, or take it home for Windows, macOS, Linux and Android and play without internet.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a1428">
+<meta property="og:title" content="El Houma"><meta property="og:description" content="A free driving and city-life game set in Sétif, Algeria.">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="../site.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<header><a class="mark" href="../#top"><span data-t="mark">El Houma</span><span class="plate">19</span></a><nav><a href="../#cars" data-t="nCars">Cars</a><a href="../#play" data-t="nPlay">What you do</a><a href="../#get" data-t="nGet">Download</a></nav><button id="lang" lang="ar">العربية</button></header>
+<main>
+<section class="view hero" id="top" data-v="0"><div><h1 class="sr">El Houma <span lang="ar">الحومة</span></h1><p data-t="lead">A city you can drive through: Sétif, with its tram, its taxis and its neighbours. Free, and it runs in the browser.</p><div class="go"><a class="b" href="./"><span data-t="start">Play now</span></a><a class="b two" href="../#get"><span data-t="home">Play without internet</span></a></div></div><button id="gas"><b id="v">0</b><i>km/h</i><span data-t="gas">Hold to accelerate</span></button></section>
+<section class="view garage" id="cars" data-v="1"><div class="top"><div><h2 id="nm"></h2><p data-t="cP">Real models, from the Renault 4 to the Golf. Pick one, paint it, open it. Drag to walk around it.</p></div><div><div id="paint" role="group"></div><div id="does" role="group"></div></div></div><div id="pick" role="group"></div></section>
+<section class="view in" data-v="2"><div><h2 data-t="iT">Everything inside works</h2><p data-t="iP">Turn the key, put the belt on, wind the windows down, signal before you turn. The wheel, the gears, the wipers and the mirrors do what they do in a car.</p><ul id="in"></ul></div></section>
+<div class="kerb"></div>
+<section class="play" id="play"><h2 data-t="pT">What you do in Sétif</h2><div id="modes"></div></section>
+<div class="kerb"></div>
+<section class="get" id="get"><h2 data-t="gT">Take it home</h2><p data-t="gP">Everything is in one package. Once it is on your machine it never needs the internet.</p><div id="dl"></div><p class="small" data-t="gN">Windows and macOS may warn that the maker is unknown, because the packages carry no paid certificate. The source is public: you can build them yourself.</p></section>
+<section class="how" id="how"><div class="cols"><div><h2 data-t="kT">In your hands</h2><div id="keys"></div></div><div><h2 data-t="rT">What it needs</h2><dl id="req"></dl></div></div></section>
+</main>
+<div class="kerb"></div>
+<footer><div><b>Hakim Bouzourdaz</b> <span lang="ar" class="ar">حكيم بوزورداز</span></div><p data-t="fP">The streets come from OpenStreetMap and Overture Maps. Models, textures and sounds are used under their own licences, each listed with its author.</p><p><a href="licenses.json" data-t="fL">All licences</a> <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> <a id="src" href="https://github.com" data-t="fS">Source on GitHub</a></p></footer>
+<script type="module" src="../site.js"></script>
+</body>
+</html>

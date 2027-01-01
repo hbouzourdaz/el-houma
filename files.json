@@ -1,0 +1,63 @@
+{
+ "version": "1.1.1",
+ "files": {
+  "android.apk": {
+   "size": 79640951,
+   "sha256": "da608763d551675bf660c229d4087db8f6b7bc56d62693896d359b77286d0ca4",
+   "parts": [
+    "ElHouma-android.apk"
+   ]
+  },
+  "linux-arm64.zip": {
+   "size": 197643009,
+   "sha256": "90db29cda702082d5716b50755a2f869576f39cf5da4b6b0c14f937307c0cde8",
+   "parts": [
+    "ElHouma-linux-arm64.zip.001",
+    "ElHouma-linux-arm64.zip.002",
+    "ElHouma-linux-arm64.zip.003"
+   ]
+  },
+  "linux-x64.zip": {
+   "size": 197824453,
+   "sha256": "c4fdc68d8dfee2c68f2b1d71e1ca27670cc4fe93d35671c84b5d8c039e03a493",
+   "parts": [
+    "ElHouma-linux-x64.zip.001",
+    "ElHouma-linux-x64.zip.002",
+    "ElHouma-linux-x64.zip.003"
+   ]
+  },
+  "mac-apple.zip": {
+   "size": 194713855,
+   "sha256": "f3b07491ef29b901020019c1caa74870fb34aec2929433644581aaaee28a17ef",
+   "parts": [
+    "ElHouma-mac-apple.zip.001",
+    "ElHouma-mac-apple.zip.002"
+   ]
+  },
+  "mac-intel.zip": {
+   "size": 202524347,
+   "sha256": "e6c534982b7f9ec2944e7c6dcfca912657ee360bc3f084a04bbbab5aa203a773",
+   "parts": [
+    "ElHouma-mac-intel.zip.001",
+    "ElHouma-mac-intel.zip.002",
+    "ElHouma-mac-intel.zip.003"
+   ]
+  },
+  "windows-x64.zip": {
+   "size": 170238997,
+   "sha256": "032696534ed273406fd39f051c5b4f8c28251b725d43b4a2c75b778036dfb54e",
+   "parts": [
+    "ElHouma-windows-x64.zip.001",
+    "ElHouma-windows-x64.zip.002"
+   ]
+  },
+  "windows-x86.zip": {
+   "size": 162470633,
+   "sha256": "28f8e3b08978ed484bc1b308c5674d86ee323726753e995e0de5f3b7a7f70175",
+   "parts": [
+    "ElHouma-windows-x86.zip.001",
+    "ElHouma-windows-x86.zip.002"
+   ]
+  }
+ }
+}

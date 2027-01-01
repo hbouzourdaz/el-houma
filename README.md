@@ -15,6 +15,8 @@ In the browser: <https://hbouzourdaz.github.io/el-houma/>. Packages for Windows,
 - **Linux**: unpack and run `el-houma`.
 - **Android** 7 or later.
 
+From version 1.3.0 the packages update themselves: with a connection they fetch only the files that changed from the site, check each against its SHA-256, and use them at the next start. Settings, Updates turns it off.
+
 ## Controls
 
 `W A S D` drive and walk · `F` get in, get out, use · `I` engine · `B` seat belt · `J` windows · `Z` `C` indicators · `H` horn · `V` camera · `L` lights · `K` wipers · `R` radio · `M` map · `G` garage · `Esc` menu. On a phone: the wheel on the screen, or tilt the phone (Settings, Steering).

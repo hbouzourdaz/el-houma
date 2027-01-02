@@ -259,6 +259,7 @@
   "files": [
    "m/ash",
    "m/oak",
+   "m/pine",
    "m/bush"
   ],
   "title": "EZ-Tree",
@@ -2656,5 +2657,298 @@
   "license_url": "",
   "source": "",
   "changes": "قُصّت الصور، واستُبدلت اللوحة المكتوبة في الأيقونة؛ خط Mr Dafoe (SIL OFL 1.1)"
+ },
+ {
+  "files": [
+   "m/amb",
+   "m/autocar",
+   "m/electric",
+   "m/pick4",
+   "m/patrol",
+   "m/rally",
+   "m/saloon",
+   "m/supercar",
+   "m/suvx",
+   "m/cab",
+   "m/trophy",
+   "m/truck",
+   "m/v12",
+   "m/vito"
+  ],
+  "title": "Free 3D models: vehicles",
+  "author": "vinish.dev",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://vinish.dev/free-3d-models/",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/concept"
+  ],
+  "title": "Car Concept",
+  "author": "Eric Chadwick (Khronos glTF Sample Assets)",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/titan"
+  ],
+  "title": "collect-cars: 4x4",
+  "author": "drcollect",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://github.com/drcollect/collect-cars",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/ferrari"
+  ],
+  "title": "Ferrari 458 Italia (three.js examples)",
+  "author": "vicent091036",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sketchfab.com/3d-models/57bf6cc56931426e87494f554df1dab6",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/clio4"
+  ],
+  "title": "Renault Clio 4 GT Line",
+  "author": "ediest",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sketchfab.com/3d-models/80771e1660ec421a815d58a3f2ce062f",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/golf7"
+  ],
+  "title": "Volkswagen Golf 7",
+  "author": "ArnaudGaidon",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sketchfab.com/3d-models/0fcad8513cc248008fbd6c19d12ebb1f",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/a3s"
+  ],
+  "title": "Audi A3 2013 Sportback",
+  "author": "Soteynik",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sketchfab.com/3d-models/dfd275a27701401b917ef633cf4c4b62",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/symb3"
+  ],
+  "title": "Dacia Logan Low Poly",
+  "author": "solid3ddd",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sketchfab.com/3d-models/aedc2d2f43fb40639d17b77f3f5c8d47",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/polo"
+  ],
+  "title": "Volkswagen Polo",
+  "author": "BHP3D",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sketchfab.com/3d-models/bab77902c638427bb85e68b6762a481f",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/mg5"
+  ],
+  "title": "MG 5",
+  "author": "tonielpro520",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sketchfab.com/3d-models/df88b21ade124fb7a9dcf1e341717445",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/proace"
+  ],
+  "title": "Toyota Proace Verso City",
+  "author": "tonielpro520",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sketchfab.com/3d-models/751c7d18c05946d18ba7953dc046dec6",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/master"
+  ],
+  "title": "Renault Master",
+  "author": "szymonpasterczyk",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sketchfab.com/3d-models/0010b5de56814093904fb808ee2fcc55",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "files": [
+   "m/leon",
+   "m/cupra"
+  ],
+  "title": "Seat Leon",
+  "author": "DR1KING100K",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sketchfab.com/3d-models/81af4beaa59447a2b825e966a7505247",
+  "changes": "خُفّف عدد المثلثات وحُوّلت الخامات"
+ },
+ {
+  "title": "Little meow of a cat 10",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/little-meow-of-a-cat-10-s1480.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/mw0.mp3"
+ },
+ {
+  "title": "Little meow of a cat 5",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/little-meow-of-a-cat-5-s1475.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/mw1.mp3"
+ },
+ {
+  "title": "Little meow of a cat 6",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/little-meow-of-a-cat-6-s1476.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/mw2.mp3"
+ },
+ {
+  "title": "Little meow of a cat 8",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/little-meow-of-a-cat-8-s1478.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/mw3.mp3"
+ },
+ {
+  "title": "Meow cat 2",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/meow-cat-2-s1890.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/mw4.mp3"
+ },
+ {
+  "title": "Sheep 1",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/sheep-1-s2343.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/sh0.mp3"
+ },
+ {
+  "title": "Sheep 4",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/sheep-4-s2346.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/sh1.mp3"
+ },
+ {
+  "title": "Sheep 6",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/sheep-6-s2348.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/sh2.mp3"
+ },
+ {
+  "title": "Sheep 8",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/sheep-8-s2350.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/sh3.mp3"
+ },
+ {
+  "title": "Flight of a pigeon",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/flight-of-a-pigeon-s0840.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, levelled, mono MP3; snd/wg0.mp3"
+ },
+ {
+  "title": "Walla, group, average discussions",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/walla-group-averages-discussions-s0684.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, made to go round, levelled, mono MP3; snd/tlk.mp3"
+ },
+ {
+  "title": "Outdoor market 3",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/outdoor-market-3-s2730.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, made to go round, levelled, mono MP3; snd/mkt.mp3"
+ },
+ {
+  "title": "Children in the street",
+  "author": "Joseph SARDIN (BigSoundBank)",
+  "source": "https://bigsoundbank.com/children-in-the-street-s0370.html",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "cut, made to go round, levelled, mono MP3; snd/kid.mp3"
+ },
+ {
+  "title": "Dove cooing",
+  "author": "mary905 (PDSounds)",
+  "source": "https://commons.wikimedia.org/wiki/File:Dove_cooing.ogg",
+  "license": "Public domain",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Dove_cooing.ogg",
+  "changes": "cut, cleaned, levelled, mono MP3; snd/co0 and co1"
+ },
+ {
+  "title": "Cat",
+  "source": "https://poly.pizza/m/6dM1J6f6pm9",
+  "author": "Poly by Google",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "changes": "smoothed, coloured anew, given joints; part of m/animals.bin"
+ },
+ {
+  "title": "Sheep",
+  "source": "https://poly.pizza/m/9nvBoaVZuX2",
+  "author": "Poly by Google",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "changes": "smoothed, coloured anew, given joints; part of m/animals.bin"
+ },
+ {
+  "title": "Mourning dove",
+  "source": "https://poly.pizza/m/1cF8DTp2sAi",
+  "author": "Poly by Google",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "changes": "smoothed, coloured anew, given joints; part of m/animals.bin"
  }
 ]
